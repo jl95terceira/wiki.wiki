@@ -81,13 +81,13 @@ One-time setup, besides Java and Maven (`mvn`):
 
    ```
    <settings>
-
      <servers>
        <server>
          <id>central</id>
          <username>{YOUR TOKEN USERNAME}</username>
          <password>{YOUR TOKEN PASSWORD}</password>
        </server>
+       ...
      </servers>
      ...
      <profiles>
@@ -101,8 +101,15 @@ One-time setup, besides Java and Maven (`mvn`):
              <gpg.passphrase>{YOUR GPG PASSPHRASE}</gpg.passphrase>
            </properties>
        </profile>
+       ...
      </profiles>
      ...
    </settings>
    ```
+___ 
 
+If you have set-up already, simply run
+
+```
+mvn source:jar javadoc:jar deploy
+```
