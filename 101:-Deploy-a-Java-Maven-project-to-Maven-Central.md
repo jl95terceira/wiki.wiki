@@ -23,7 +23,7 @@ One-time setup, besides Java and Maven (`mvn`):
 
 1. install [GnuPG](https://www.gnupg.org/download/index.html) (`gpg`)
 
-   Generate keys like so. You must provide a passphrase.
+   Generate keys like so. You will be asked to specify a passphrase for them.
 
    ```
    gpg --gen-key
