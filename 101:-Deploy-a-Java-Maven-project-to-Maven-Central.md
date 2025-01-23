@@ -7,7 +7,7 @@ TLDR of the above, below
 
 ___
 
-One-time setup, besides Java and Maven (`mvn`):
+One-time setup, assuming you have a JDK and Maven (`mvn`) installed already:
 
 1. create a [SonaType](https://central.sonatype.com/) account
 
